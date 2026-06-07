@@ -1,4 +1,4 @@
-## Real MySQL 8.0 (1권)
+## 💾 Real MySQL 8.0 (1권)
 date : `2026-06-07 ~ On Going`
 
 ### 👥 멤버
